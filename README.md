@@ -2,6 +2,13 @@
 
 Predict term-deposit subscription from bank telemarketing data using machine learning.
 
+## Key Results & Resume Highlights
+
+- **45,211-Record Imbalanced Classification Pipeline**: Processed UCI/Kaggle Bank Marketing data (`39,922` negative / `5,289` positive, **11.70% subscription rate**) with an 80/20 stratified split (`9,043` test samples; training capped at `20,000` rows for SVM scalability) and `StandardScaler`.
+- **Feature Engineering**: Created **5 composite domain features** (`financial_health_score`, `engagement_intensity`, `clv_proxy`, `campaign_effectiveness`, `digital_engagement`), expanding the feature space from 16 raw features to **21 features**.
+- **Model Benchmarks (`model_results.csv`)**: **SVM** achieved **0.8918 ROC-AUC** and **0.8185 Recall**, while **Logistic Regression** achieved **0.8879 ROC-AUC**, **0.7873 Recall**, and **0.5163 F1-Score**.
+- **Top Predictors by Correlation**: `duration` (`0.3945`), `engagement_intensity` (`0.3005`), `campaign_effectiveness` (`0.2524`), `digital_engagement` (`0.1697`), and `contact` (`-0.1484`).
+
 ## Data source (Kaggle)
 
 - **Kaggle dataset:** [`abdelazizsami/bank-marketing`](https://www.kaggle.com/datasets/abdelazizsami/bank-marketing) — mirror of the UCI Bank Marketing data
@@ -33,8 +40,8 @@ Predict term-deposit subscription from bank telemarketing data using machine lea
 
 | Model | ROC-AUC | Precision | Recall | F1-Score |
 |-------|---------|-----------|--------|----------|
-| Logistic Regression | 0.888 | 0.384 | 0.787 | 0.516 |
-| SVM | 0.892 | 0.376 | 0.819 | 0.515 |
+| Logistic Regression | 0.8879 | 0.3840 | 0.7873 | 0.5163 |
+| SVM | 0.8918 | 0.3759 | 0.8185 | 0.5152 |
 
 ## Dashboards Generated
 
